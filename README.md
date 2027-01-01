@@ -14,7 +14,7 @@ Based in Brazil · Working remotely with a Lisbon-based team
 
 
 <a href="https://www.linkedin.com/in/matheusmaat"><img src="https://img.shields.io/badge/LET'S_CONNECT-7C3AED?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="mailto:matts14smkd@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Send me an email" /></a>
+<a href="mailto:maat.mbx@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Send me an email" /></a>
 
 
 </div>
@@ -77,7 +77,7 @@ I like working close to the product: asking questions, thinking through edge cas
 Let's talk about web, mobile, or a product that needs both.
 
 
-[LinkedIn](https://www.linkedin.com/in/matheusmaat) · [Email](mailto:matts14smkd@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/matheusmaat) · [Email](mailto:maat.mbx@gmail.com)
 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0d1117&height=100&section=footer" alt="" />
